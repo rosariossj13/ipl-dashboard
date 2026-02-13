@@ -8,7 +8,8 @@ st.markdown("### Full IPL Historical Analysis (2008–Present)")
 
 @st.cache_data
 def load_data():
-    df = pd.read_csv("ipl_master_database.csv", low_memory=False)
+    url = "https://drive.google.com/uc?id=1uaOW4AvJehg6MHq44OiTeOfLEvRthPS7"
+    df = pd.read_csv(url, low_memory=False)
     df = df[df["ball"].notna()]
     return df
 
